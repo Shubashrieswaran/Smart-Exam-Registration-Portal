@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Exam Registration</title>
+
+<link rel="stylesheet" href="../../css/exam-registration.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎓 SMART EXAMINATION PORTAL</h1>
+
+<p>Current Semester & Arrear Examination Registration</p>
+
+<nav>
+
+<a href="student-dashboard.html">Dashboard</a>
+
+<a href="registration.html">Registration</a>
+
+<a href="student-login.html">Logout</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<div class="container">
+
+<h2>Upload Previous Semester Marksheet</h2>
+
+<div class="upload-box">
+
+<p>Please upload your previous semester marksheet for automatic arrear detection.</p>
+
+<input type="file" accept=".pdf,.jpg,.jpeg,.png">
+
+<button>Upload Marksheet</button>
+
+<p class="note">
+Supported Files : PDF, JPG, JPEG, PNG
+</p>
+
+</div>
+
+<div class="info">
+
+<p>
+
+The uploaded marksheet is used only to identify arrear subjects.
+Current semester subjects are automatically loaded from the college database.
+
+</p>
+
+</div>
+
+<hr>
+
+<h2>Student Information</h2>
+
+<div class="details">
+
+<div class="field">
+
+<label>Register Number</label>
+
+<input type="text" value="Automatically Extracted" readonly>
+
+</div>
+
+<div class="field">
+
+<label>Student Name</label>
+
+<input type="text" value="Automatically Extracted" readonly>
+
+</div>
+
+<div class="field">
+
+<label>Department</label>
+
+<input type="text" value="Automatically Extracted" readonly>
+
+</div>
+
+<div class="field">
+
+<label>Current Semester</label>
+
+<input type="text" value="Automatically Extracted" readonly>
+
+</div>
+
+<div class="field">
+
+<label>Academic Year</label>
+
+<input type="text" value="Automatically Extracted" readonly>
+
+</div>
+
+<div class="field">
+
+<label>Regulation</label>
+
+<input type="text" value="Automatically Extracted" readonly>
+
+</div>
+
+</div>
+
+<hr>
+
+<h2>Current Semester Subjects</h2>
+
+<table>
+
+<tr>
+
+<th>Subject Code</th>
+
+<th>Subject Name</th>
+
+<th>Paper Type</th>
+
+<th>Fee</th>
+
+</tr>
+
+<tr>
+
+<td>CS801</td>
+
+<td>Artificial Intelligence</td>
+
+<td>Theory</td>
+
+<td>₹200</td>
+
+</tr>
+
+<tr>
+
+<td>CS802</td>
+
+<td>Cloud Computing</td>
+
+<td>Theory</td>
+
+<td>₹200</td>
+
+</tr>
+
+<tr>
+
+<td>CS803</td>
+
+<td>Major Project</td>
+
+<td>Integrated</td>
+
+<td>₹400</td>
+
+</tr>
+
+<tr>
+
+<td>CS804</td>
+
+<td>Professional Ethics</td>
+
+<td>Theory</td>
+
+<td>₹200</td>
+
+</tr>
+
+</table>
+
+<hr>
+
+<h2>Extracted Arrear Subjects</h2>
+
+<p class="table-note">
+
+The following arrear subjects were automatically extracted from the uploaded marksheet.
+
+</p>
+
+<table>
+
+<tr>
+
+<th>Subject Code</th>
+
+<th>Subject Name</th>
+
+<th>Paper Type</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>CS702</td>
+
+<td>Operating Systems</td>
+
+<td>Theory</td>
+
+<td>Automatically Registered</td>
+
+</tr>
+
+<tr>
+
+<td>CS703L</td>
+
+<td>Java Programming Laboratory</td>
+
+<td>Laboratory</td>
+
+<td>Automatically Registered</td>
+
+</tr>
+
+</table>
+
+<hr>
+
+<h2>Fee Summary</h2>
+
+<div class="fee-summary">
+
+<div class="fee-row">
+
+<span>Current Semester Fee</span>
+
+<span id="currentFee">₹1000</span>
+
+</div>
+
+<div class="fee-row">
+
+<span>Arrear Examination Fee</span>
+
+<span id="arrearFee">₹500</span>
+
+</div>
+
+<div class="fee-row total">
+
+<span>Total Examination Fee</span>
+
+<span id="totalFee">₹1500</span>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<a href="arrear.html">
+<button>Back</button>
+</a>
+
+<button>Generate Fee Summary</button>
+
+<a href="payment.html">
+<button>Proceed to Payment</button>
+</a>
+
+</div>
+
+</div>
+
+</main>
+
+</body>
+
+</html>

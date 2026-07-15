@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hall Ticket</title>
+<link rel="stylesheet" href="../../css/hall-ticket.css">
+</head>
+
+<body>
+
+<header>
+<h1>🎓 SMART EXAMINATION PORTAL</h1>
+<p>Hall Ticket</p>
+
+<nav>
+<a href="student-dashboard.html">Dashboard</a>
+<a href="student-login.html">Logout</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<h2>Examination Hall Ticket</h2>
+
+<div class="details">
+
+<label>Student Name</label>
+<input type="text" id="studentName" readonly>
+
+<label>Register Number</label>
+<input type="text" id="registerNo" readonly>
+
+<label>Department</label>
+<input type="text" id="department" readonly>
+
+<label>Semester</label>
+<input type="text" id="semester" readonly>
+
+<label>Hall Ticket No</label>
+<input type="text" id="hallTicketNo" readonly>
+
+<label>Exam Date</label>
+<input type="text" id="examDate" readonly>
+
+<label>Exam Time</label>
+<input type="text" id="examTime" readonly>
+
+<label>Exam Centre</label>
+<input type="text" id="examCentre" readonly>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="window.print()" class="btn">
+Print Hall Ticket
+</button>
+
+<a href="my-registrations.html" class="btn">
+Next
+</a>
+
+</div>
+
+</div>
+<script src="../js/student-data.js"></script>
+
+<script src="../js/hall-ticket.js"></script>
+</body>
+</html>

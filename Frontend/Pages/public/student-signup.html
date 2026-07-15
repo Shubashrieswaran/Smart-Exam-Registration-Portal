@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Sign Up</title>
+    <link rel="stylesheet" href="../../css/student-signup.css">
+</head>
+<body>
+<header>
+    <h1>🎓 SMART EXAMINATION PORTAL</h1>
+    <p>Student Registration</p>
+</header>
+<div class="signup-container">
+    <div class="signup-box">
+        <h2>Create Student Account</h2>
+        <form id="signupForm">
+
+<input type="text" id="name" placeholder="Full Name">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="text" id="registerNo" placeholder="Register Number">
+
+<select id="department" required>
+    <option value="">Select Department</option>
+    <option value="Computer Science and Engineering">Computer Science and Engineering</option>
+    <option value="Information Technology">Information Technology</option>
+    <option value="Artificial Intelligence and Data Science">Artificial Intelligence and Data Science</option>
+    <option value="Electronics and Communication Engineering">Electronics and Communication Engineering</option>
+    <option value="Electrical and Electronics Engineering">Electrical and Electronics Engineering</option>
+    <option value="Mechanical Engineering">Mechanical Engineering</option>
+    <option value="Civil Engineering">Civil Engineering</option>
+</select>
+
+<select id="semester" required>
+    <option value="">Select Semester</option>
+    <option value="I">Semester I</option>
+    <option value="II">Semester II</option>
+    <option value="III">Semester III</option>
+    <option value="IV">Semester IV</option>
+    <option value="V">Semester V</option>
+    <option value="VI">Semester VI</option>
+    <option value="VII">Semester VII</option>
+    <option value="VIII">Semester VIII</option>
+</select>
+
+<input type="password" id="password" placeholder="Password">
+
+<input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+<button type="submit">
+Register
+</button>
+
+</form>
+        <p class="login-link">
+            Already have an account?
+            <a href="student-login.html">Login</a>
+        </p>
+    </div>
+</div>
+<script src="../../js/student-signup.js"></script>
+</body>
+</html>

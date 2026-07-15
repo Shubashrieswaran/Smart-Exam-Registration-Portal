@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Marksheet</title>
+    <link rel="stylesheet" href="../../css/upload-marksheet.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 SMART EXAMINATION PORTAL</h1>
+        <p>Upload Previous Semester Marksheet</p>
+
+        <nav>
+            <a href="student-dashboard.html">Dashboard</a>
+            <a href="student-login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="container">
+
+            <h2>Exam Registration - Step 1</h2>
+
+            <p class="description">
+                Upload your previous semester marksheet. The system will automatically extract your
+                student details and identify any arrear subjects for examination registration.
+            </p>
+
+            <div class="upload-box">
+
+                <img src="../../images/upload.png" alt="Upload Icon" class="upload-image">
+
+                <h3>Upload Your Marksheet</h3>
+
+                <p>Supported Formats: PDF, JPG, JPEG, PNG</p>
+<form id="marksheetForm">
+
+    <input
+        type="file"
+        id="marksheet"
+        accept=".pdf,.jpg,.jpeg,.png"
+        required>
+
+    <p id="fileName"></p>
+
+    <button type="submit" class="upload-btn">
+        Upload Marksheet
+    </button>
+
+</form>
+
+            </div>
+
+            <div class="instructions">
+
+                <h3>Instructions</h3>
+
+                <ul>
+                    <li>Upload only your latest semester marksheet.</li>
+                    <li>File size should not exceed 5 MB.</li>
+                    <li>Ensure the marksheet is clear and readable.</li>
+                    <li>Only PDF, JPG, JPEG and PNG files are accepted.</li>
+                    <li>The system will automatically detect arrear subjects.</li>
+                </ul>
+
+            </div>
+
+            <div class="buttons">
+
+    <a href="student-dashboard.html" class="btn">
+        Back
+    </a>
+
+    <button
+        id="nextBtn"
+        class="btn"
+        disabled>
+        Next
+    </button>
+
+</div>
+
+        </div>
+
+    </main>
+<script src="../../js/upload-marksheet.js"></script>
+</body>
+
+</html>

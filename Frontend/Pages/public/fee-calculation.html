@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fee Calculation</title>
+
+<link rel="stylesheet" href="../../css/fee-calculation.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>SMART EXAMINATION REGISTRATION & FEE MANAGEMENT PORTAL</h1>
+
+<p>Exam Fee Calculation</p>
+
+<nav>
+
+<a href="student-dashboard.html">Dashboard</a>
+
+<a href="profile.html">Profile</a>
+
+<a href="student-login.html">Logout</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<div class="container">
+
+<h2>Student Details</h2>
+
+<div class="student-details">
+
+<div class="box">
+<label>Register Number</label>
+<input type="text" value="22CSR001" readonly>
+</div>
+
+<div class="box">
+<label>Student Name</label>
+<input type="text" value="Shubashri E" readonly>
+</div>
+
+<div class="box">
+<label>Department</label>
+<input type="text" value="Computer Science and Engineering" readonly>
+</div>
+
+<div class="box">
+<label>Semester</label>
+<input type="text" value="VIII" readonly>
+</div>
+
+</div>
+
+<hr>
+
+<h2>Current Semester Examination Fee</h2>
+
+<table>
+
+<tr>
+<th>Subject Code</th>
+<th>Subject Name</th>
+<th>Paper Type</th>
+<th>Fee</th>
+</tr>
+
+<tr>
+<td>CS801</td>
+<td>Artificial Intelligence</td>
+<td>Theory</td>
+<td>₹200</td>
+</tr>
+
+<tr>
+<td>CS802</td>
+<td>Cloud Computing</td>
+<td>Theory</td>
+<td>₹200</td>
+</tr>
+
+<tr>
+<td>CS803</td>
+<td>Major Project</td>
+<td>Integrated</td>
+<td>₹400</td>
+</tr>
+
+<tr class="total">
+<td colspan="3">Current Semester Fee</td>
+<td>₹800</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>Arrear Examination Fee</h2>
+
+<table>
+
+<tr>
+<th>Subject Code</th>
+<th>Subject Name</th>
+<th>Paper Type</th>
+<th>Fee</th>
+</tr>
+
+<tr>
+<td>CS702</td>
+<td>Operating Systems</td>
+<td>Theory</td>
+<td>₹200</td>
+</tr>
+
+<tr>
+<td>CS703L</td>
+<td>Java Programming Lab</td>
+<td>Lab</td>
+<td>₹150</td>
+</tr>
+
+<tr class="total">
+<td colspan="3">Arrear Fee</td>
+<td>₹350</td>
+</tr>
+
+</table>
+
+<hr>
+
+<div class="fee-summary">
+
+    <h2>Fee Summary</h2>
+
+    <p>Current Semester Fee :
+        ₹<span id="currentFee">0</span>
+    </p>
+
+    <p>Theory Arrear Fee :
+        ₹<span id="theoryFee">0</span>
+    </p>
+
+    <p>Laboratory Arrear Fee :
+        ₹<span id="labFee">0</span>
+    </p>
+
+    <p>Integrated Arrear Fee :
+        ₹<span id="integratedFee">0</span>
+    </p>
+
+    <hr>
+
+    <h3>Total Fee :
+        ₹<span id="totalFee">0</span>
+    </h3>
+
+</div>
+
+<div class="buttons">
+<a href="student-dashboard.html" class="btn">
+Back
+</a>
+
+    <button id="payBtn" class="btn">
+        Proceed to Payment
+    </button>
+
+</div>
+<div class="buttons">
+
+<a href="arrear.html" class="btn back">
+Back
+</a>
+
+<a href="exam-registration.html" class="btn">
+Proceed to Exam Registration
+</a>
+
+</div>
+
+</div>
+
+</main>
+<script src="../../js/fee-calculation.js"></script>
+</body>
+
+</html>

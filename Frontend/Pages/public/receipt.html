@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payment Receipt</title>
+
+<link rel="stylesheet" href="../../css/receipt.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>SMART EXAMINATION REGISTRATION & FEE MANAGEMENT PORTAL</h1>
+
+<p>Examination Fee Payment Receipt</p>
+
+<nav>
+
+<a href="student-dashboard.html">Dashboard</a>
+
+<a href="payment-success.html">Payment Status</a>
+
+<a href="student-login.html">Logout</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<div class="container">
+
+<h2>Official Payment Receipt</h2>
+
+<hr>
+
+<div class="receipt-details">
+
+<div class="input-box">
+
+<label>Student Name</label>
+
+<input type="text" id="studentName" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Register Number</label>
+
+<input type="text" id="registerNo" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Department</label>
+
+<input type="text" id="department" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Semester</label>
+
+<input type="text" id="semester" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Transaction ID</label>
+
+<input type="text" id="transactionId" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Payment Date</label>
+
+<input type="text" id="paymentDate" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Payment Method</label>
+
+<input type="text" id="paymentMethod" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Amount Paid</label>
+
+<input type="text" id="paymentAmount" readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Payment Status</label>
+
+<input type="text" id="paymentStatus" readonly>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="buttons">
+
+<button onclick="window.print()" class="btn">
+
+🖨 Print Receipt
+
+</button>
+
+<a href="hall-ticket.html" class="btn">
+
+Next
+
+</a>
+
+</div>
+
+</div>
+
+</main>
+
+<script src="../../js/receipt.js"></script>
+
+</body>
+
+</html>

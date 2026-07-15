@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Sign Up</title>
+    <link rel="stylesheet" href="../../css/admin-signup.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 SMART EXAMINATION PORTAL</h1>
+        <p>Admin Registration</p>
+    </header>
+
+    <div class="signup-container">
+
+        <div class="signup-box">
+
+            <h2>👨‍💼 Admin Registration</h2>
+
+            <form action="admin.html">
+
+                <label>Admin ID</label>
+                <input type="text" placeholder="Enter Admin ID" required>
+                <label>Admin Name</label>
+                <input type="text" placeholder="Enter Admin Name" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter Email Address" required>
+
+                <label>Mobile Number</label>
+                <input type="tel" placeholder="Enter Mobile Number" required>
+                <label>Role</label>
+
+                <select required>
+                <option value="">Select Role</option>
+                <option>Controller of Examinations (COE)</option>
+                <option>Assistant Controller of Examinations</option>
+                <option>Examination Cell Staff</option>
+                <option>Head of Department (HOD)</option>
+                <option>Department Coordinator</option>
+                <option>Administrator</option>
+                </select>
+                <label>Department</label>
+                <select required>
+                    <option value="">Select Department</option>
+                    <option>Computer Science and Engineering (CSE)</option>
+                    <option>Information Technology (IT)</option>
+                    <option>Artificial Intelligence & Data Science (AI & DS)</option>
+                    <option>Artificial Intelligence & Machine Learning (AI & ML)</option>
+                    <option>Electronics and Communication Engineering (ECE)</option>
+                    <option>Electrical and Electronics Engineering (EEE)</option>
+                    <option>Mechanical Engineering</option>
+                    <option>Civil Engineering</option>
+                    <option>Examination Cell</option>
+                    <option>Administration</option>
+                </select>
+
+                <label>Password</label>
+                <input type="password" placeholder="Create Password" required>
+
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm Password" required>
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="admin.html">Login</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Examination Fee Payment</title>
+<link rel="stylesheet" href="../../css/payment.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>SMART EXAMINATION REGISTRATION & FEE MANAGEMENT PORTAL</h1>
+
+<p>Online Examination Fee Payment</p>
+
+<nav>
+<a href="student-dashboard.html">Dashboard</a>
+<a href="exam-registration.html">Exam Registration</a>
+<a href="student-login.html">Logout</a>
+</nav>
+
+</header>
+
+<main>
+
+<div class="container">
+
+<h2>Student Information</h2>
+
+<div class="student-details">
+
+<div class="input-box">
+<label>Register Number</label>
+<input type="text" id="registerNo" readonly>
+</div>
+
+<div class="input-box">
+<label>Student Name</label>
+<input type="text" id="studentName" readonly>
+</div>
+
+<div class="input-box">
+<label>Department</label>
+<input type="text" id="department" readonly>
+</div>
+
+<div class="input-box">
+<label>Semester</label>
+<input type="text" id="semester" readonly>
+</div>
+
+</div>
+
+<hr>
+
+<h2>Fee Summary</h2>
+
+<table>
+
+<tr>
+<th>Description</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>Current Semester Examination Fee</td>
+<td id="currentSemesterFee">₹0</td>
+</tr>
+
+<tr>
+<td>Arrear Examination Fee</td>
+<td id="arrearFee">₹0</td>
+</tr>
+
+<tr class="total-row">
+<td>Total Examination Fee</td>
+<td id="totalFee">₹0</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>Select Payment Method</h2>
+
+<div class="payment-method">
+
+<label><input type="radio" name="payment" checked> UPI</label>
+
+<label><input type="radio" name="payment"> Debit Card</label>
+
+<label><input type="radio" name="payment"> Credit Card</label>
+
+<label><input type="radio" name="payment"> Net Banking</label>
+
+</div>
+
+<hr>
+<h2>Payment Details</h2>
+
+<form id="paymentForm">
+
+<div class="payment-box">
+
+<div class="input-box">
+
+<label>Card Holder Name</label>
+
+<input
+type="text"
+id="cardName"
+placeholder="Enter Card Holder Name"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>Card Number</label>
+
+<input
+type="text"
+id="cardNumber"
+maxlength="16"
+placeholder="Enter Card Number"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>Expiry Date</label>
+
+<input
+type="month"
+id="expiry"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>CVV</label>
+
+<input
+type="password"
+id="cvv"
+maxlength="3"
+placeholder="CVV"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>Total Amount</label>
+
+<input
+type="text"
+id="amount"
+readonly>
+
+</div>
+
+</div>
+
+<hr>
+
+<h2>Payment Instructions</h2>
+
+<div class="instructions">
+
+<ul>
+
+<li>Verify the examination fee before making payment.</li>
+
+<li>Payment once completed cannot be cancelled.</li>
+
+<li>Receipt will be generated automatically after successful payment.</li>
+
+<li>Hall Ticket can be downloaded only after successful payment.</li>
+
+<li>Keep the transaction details for future reference.</li>
+
+</ul>
+
+</div>
+
+<div class="buttons">
+
+<a href="exam-registration.html" class="btn">
+Back
+</a>
+
+<button
+type="submit"
+class="btn">
+Pay Now
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</main>
+<script src="../../js/payment.js"></script>
+</body>
+</html>

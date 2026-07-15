@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detected Arrear Subjects</title>
+    <link rel="stylesheet" href="../../css/arrear.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 SMART EXAMINATION PORTAL</h1>
+    <p>Detected Arrear Subjects</p>
+
+    <nav>
+        <a href="student-dashboard.html">Dashboard</a>
+        <a href="upload-marksheet.html">Upload Marksheet</a>
+        <a href="student-login.html">Logout</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="summary">
+
+<h3>Registration Summary</h3>
+
+<p>Theory Papers :
+<strong id="theoryCount">0</strong></p>
+
+<p>Laboratory Papers :
+<strong id="labCount">0</strong></p>
+
+<p>Integrated Papers :
+<strong id="integratedCount">0</strong></p>
+
+</div>
+<table>
+
+<thead>
+<tr>
+    <th>Subject Code</th>
+    <th>Subject Name</th>
+    <th>Paper Type</th>
+    <th>Grade</th>
+    <th>Status</th>
+</tr>
+</thead>
+
+<tbody id="arrearTable">
+
+</tbody>
+
+</table>
+<div class="buttons">
+
+<a href="upload-marksheet.html" class="btn">
+Back
+</a>
+
+<a href="fee-calculation.html" class="btn">
+    Generate Fee Summary
+</a>
+
+</div>
+
+</div>
+
+</main>
+<script src="../../js/arrear.js"></script>
+</body>
+</html>
